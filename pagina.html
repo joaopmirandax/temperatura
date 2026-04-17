@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Temperatura </title>
+     <link rel="stylesheet" href="CSS/pagina.css">
+     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+    
+       <div class="card">
+
+    <div class="cabeca">
+      <div class="tema">☀️ TEMPERATURA GROUP </div>
+    </div>
+
+    <div class="main">
+
+      <div class="esquerda">
+         <div class="topo-temp">
+          <div class="sol">☀️</div>
+
+            <div class="temp-card">
+
+              <div class="umidade" id="umidade"></div>
+
+                <div class="temp-content">
+                  <span>☀️</span>
+                  <span class="temp" id="temp"></span>
+              </div>
+           </div>
+          </div>
+
+        <canvas id="tempChart"></canvas>
+      </div>
+
+      <div class="direita">
+        <h3> RECENTES </h3>
+        <div id="recente"></div>
+      </div>
+
+    </div>
+
+  </div>
+    <script src="JS/teste.js"></script>
+
+</body>
+</html>
